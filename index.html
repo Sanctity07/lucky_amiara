@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lucky Amiara — Flutter Developer</title>
+<meta name="description" content="Lucky Amiara — Flutter developer building toward Flutter ML Engineering. Building Connectify and SafeNaija in public. Author of A Future Built by Inaction.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="logo">LA<span class="logo-dot">.</span></a>
+    <nav class="main-nav">
+      <a href="#work">Work</a>
+      <a href="#log">Build Log</a>
+      <a href="#writing">Writing</a>
+      <a href="#elsewhere">Elsewhere</a>
+    </nav>
+    <a href="#" class="resume-btn" id="resumeLink" target="_blank" rel="noopener">
+      Résumé <span aria-hidden="true">↗</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-controls="mobileNav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav">
+  <a href="#work">Work</a>
+  <a href="#log">Build Log</a>
+  <a href="#writing">Writing</a>
+  <a href="#elsewhere">Elsewhere</a>
+  <a href="#" id="resumeLinkMobile" class="resume-btn" target="_blank" rel="noopener">Résumé ↗</a>
+</nav>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Nigeria — building in public, day by day</p>
+      <h1 class="hero-heading">
+        Lucky Amiara
+        <span class="hero-heading-alt">writes code, ships apps,<br>and shows the work.</span>
+      </h1>
+      <p class="hero-text">
+        I'm a Flutter developer and software engineering student, currently rebuilding my career
+        path toward <strong>Flutter ML Engineering</strong>. I build real apps for real problems —
+        then I write about the process, the wins, and the parts nobody posts about.
+      </p>
+      <div class="hero-actions">
+        <a href="#" class="btn btn-primary" id="resumeLinkHero" target="_blank" rel="noopener">View Résumé</a>
+        <a href="#log" class="btn btn-ghost">See what I'm building →</a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="log-section" id="log">
+    <div class="section-head">
+      <p class="eyebrow">The build log</p>
+      <h2>Not a highlight reel — a running log.</h2>
+      <p class="section-sub">Entries from the actual work, in the order it happened.</p>
+    </div>
+
+    <div class="log-terminal">
+      <div class="log-terminal-bar">
+        <span class="log-dot red"></span><span class="log-dot amber"></span><span class="log-dot green"></span>
+        <span class="log-terminal-title">~/lucky/build-log</span>
+      </div>
+      <ul class="log-entries">
+        <li class="log-entry">
+          <span class="log-tag tag-book">book</span>
+          <span class="log-time">Q1</span>
+          <p>Published <em>A Future Built by Inaction</em> — an ebook on Awareness, Excuses, Consequences,
+          and Shift — grown out of a 30-day newsletter series. Live on Selar.</p>
+        </li>
+        <li class="log-entry">
+          <span class="log-tag tag-code">connectify</span>
+          <span class="log-time">Q2</span>
+          <p>Built out Connectify, a home-services marketplace — provider profiles, settings, persistence,
+          and UI polish on Flutter + Firebase.</p>
+        </li>
+        <li class="log-entry">
+          <span class="log-tag tag-code">safenaija</span>
+          <span class="log-time">Q2</span>
+          <p>Started SafeNaija, a real-time community safety intelligence app for Nigeria — Flutter + Firebase,
+          auth flow and core screens in progress. Paused deliberately until Connectify ships.</p>
+        </li>
+        <li class="log-entry">
+          <span class="log-tag tag-learn">learning</span>
+          <span class="log-time">Ongoing</span>
+          <p>Working a structured study plan toward Flutter ML Engineering — documented publicly under
+          <code>#FlutterToML</code>.</p>
+        </li>
+        <li class="log-entry">
+          <span class="log-tag tag-content">content</span>
+          <span class="log-time">Now</span>
+          <p>120 days of consistent, honest posting — the process, not the performance.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+   <section class="work-section" id="work">
+    <div class="section-head">
+      <p class="eyebrow">What I've built</p>
+      <h2>Apps, not just prototypes.</h2>
+    </div>
+
+    <div class="project-grid">
+      <article class="project-card">
+        <div class="project-top">
+          <h3>Connectify</h3>
+          <span class="status-pill status-building">In progress</span>
+        </div>
+        <p class="project-desc">A home services marketplace connecting people to trusted local providers —
+        built with a clean, cream-and-Urbanist design system.</p>
+        <div class="project-stack">
+          <span>Flutter</span><span>Firebase</span><span>Provider profiles</span><span>Persistence</span>
+        </div>
+      </article>
+
+      <article class="project-card project-card-alt">
+        <div class="project-top">
+          <h3>SafeNaija</h3>
+          <span class="status-pill status-paused">Paused</span>
+        </div>
+        <p class="project-desc">A real-time safety intelligence app for Nigerian communities — dark theme,
+        green primary, built for speed when it matters most.</p>
+        <div class="project-stack">
+          <span>Flutter</span><span>Firebase</span><span>Real-time</span><span>Auth flow</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="skills-row">
+      <span>Flutter</span><span>Dart</span><span>Firebase</span><span>REST APIs</span>
+      <span>State Management</span><span>UI Systems</span><span>Python (learning)</span>
+      <span>ML Fundamentals (learning)</span>
+    </div>
+  </section>
+
+
+  <section class="writing-section" id="writing">
+    <div class="section-head">
+      <p class="eyebrow">Words, not just code</p>
+      <h2>I write my way through things too.</h2>
+    </div>
+
+    <div class="writing-grid">
+      <div class="book-card">
+        <div class="book-cover" aria-hidden="true">
+          <span class="book-cover-title">A Future<br>Built by<br>Inaction</span>
+        </div>
+        <div class="book-info">
+          <h3>A Future Built by Inaction</h3>
+          <p>Four chapters — Awareness, Excuses, Consequences, Shift — on the cost of staying still.
+          Grown from a 30-day daily series into a full ebook.</p>
+          <a href="https://selar.com/bmf2542884" class="text-link" target="_blank" rel="noopener">Get the book on Selar ↗</a>
+        </div>
+      </div>
+
+      <div class="substack-card">
+        <h3>Substack</h3>
+        <p>Faith, personal development, and honest Gen Z commentary — no performed motivation, just the real thing.</p>
+        <a href="https://substack.com/@luckyamiara" class="text-link" target="_blank" rel="noopener">Read the newsletter ↗</a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="elsewhere-section" id="elsewhere">
+    <div class="section-head">
+      <p class="eyebrow">Elsewhere</p>
+      <h2>Follow the process in real time.</h2>
+    </div>
+    <div class="elsewhere-grid">
+      <a href="https://instagram.com/lucky_amiara" class="elsewhere-card" target="_blank" rel="noopener">
+        <span class="elsewhere-label">Instagram</span>
+        <span class="elsewhere-handle">@lucky_amiara</span>
+      </a>
+      <a href="https://www.youtube.com/@TechnicalAjana" class="elsewhere-card" target="_blank" rel="noopener">
+        <span class="elsewhere-label">YouTube</span>
+        <span class="elsewhere-handle">Technical Ajana</span>
+      </a>
+      <a href="https://www.tiktok.com/@luckyamiara" class="elsewhere-card" target="_blank" rel="noopener">
+        <span class="elsewhere-label">TikTok</span>
+        <span class="elsewhere-handle">@luckyamiara</span>
+      </a>
+      <a href="https://ng.linkedin.com/in/lucky-amiara" class="elsewhere-card" target="_blank" rel="noopener">
+        <span class="elsewhere-label">LinkedIn</span>
+        <span class="elsewhere-handle">Lucky Amiara</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="footer-inner">
+    <h2>Let's build something worth documenting.</h2>
+    <p class="footer-sub">Open to Flutter roles, collaborations, and honest conversations.</p>
+    <div class="footer-actions">
+      <a href="mailto:Amiaralucky27@gmail.com" class="btn btn-primary">Email me</a>
+      <a href="#" class="btn btn-ghost" id="resumeLinkFooter" target="_blank" rel="noopener">View Résumé</a>
+    </div>
+    <p class="footer-fine">Lucky Amiara — Nigeria — © <span id="year"></span></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
